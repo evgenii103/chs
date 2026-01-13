@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<!-- Объявление типа документа HTML5 -->
+<html lang="ru">
+<!-- Основной тег документа с указанием языка - русский -->
+<head>
+    <!-- Секция заголовка с метаданными, стилями и скриптами -->
+    <meta charset="UTF-8">
+    <!-- Установка кодировки UTF-8 для корректного отображения русских символов -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Настройка адаптивного отображения на мобильных устройствах -->
+    <title>Безопасность в ЧС - Правила поведения при чрезвычайных ситуациях</title>
+    <!-- Заголовок страницы, отображается во вкладке браузера -->
+    
+    <!-- Подключение внешних CSS файлов -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Основной файл стилей сайта -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Подключение библиотеки иконок Font Awesome 6.4.0 -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Подключение шрифтов Google Fonts: Roboto и Open Sans -->
+</head>
+<body>
+    <!-- Начало основного содержимого страницы -->
+    
+   <!-- Шапка сайта -->
+<header class="header">
+    <div class="container">
+        <!-- Верхняя часть шапки - логотип сайта и МЧС на одной линии -->
+        <div class="header-top">
+            <!-- Левый блок с логотипом сайта (крупный) -->
+            <div class="header-logo">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <!-- Иконка щита для символики безопасности -->
+                    <h1>Безопасность в ЧС</h1>
+                    <!-- Основной заголовок сайта -->
+                </div>
+            </div>
+            
+            <!-- Правый блок с логотипом МЧС -->
+            <div class="header-mchs">
+                <div class="mchs-logo">
+                    <img src="images/emblem.JPG" alt="Логотип МЧС России" class="mchs-image">
+                    <!-- Изображение логотипа МЧС России -->
+                    <p class="mchs-text">МЧС России</p>
+                    <!-- Подпись под логотипом МЧС -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Нижняя часть шапки - навигационное меню -->
+        <div class="header-bottom">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <!-- Список навигационных ссылок с иконками -->
+                    <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="#threats" class="nav-link"><i class="fas fa-exclamation-triangle"></i> Угрозы</a></li>
+                    <li><a href="#info" class="nav-link"><i class="fas fa-bullhorn"></i> Информирование</a></li>
+                    <li><a href="#instructions" class="nav-link"><i class="fas fa-list-ol"></i> Инструкции</a></li>
+                    <li><a href="#scenarios" class="nav-link"><i class="fas fa-random"></i> Сценарии</a></li>
+                    <li><a href="#links" class="nav-link"><i class="fas fa-external-link-alt"></i> Актуальные ссылки</a></li>
+                    <li><a href="#contacts" class="nav-link"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <!-- Кнопка мобильного меню (гамбургер) -->
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </div>
+</header>
+<!-- Конец шапки сайта -->
+            
+    <!-- Основное содержимое страницы -->
+    <main class="main-content">
+        <!-- Главная секция с приветствием -->
+        <section class="hero" id="home">
+            <!-- Герой-секция с якорем для навигации -->
+            <div class="container">
+                <!-- Контейнер для центрирования контента -->
+                <div class="hero-content">
+                    <!-- Контейнер с основным контентом герой-секции -->
+                    <h2 class="hero-title">Знания, которые спасают жизни</h2>
+                    <!-- Главный заголовок герой-секции -->
+                    <p class="hero-text">Узнайте, как правильно действовать в различных чрезвычайных ситуациях, чтобы защитить себя и своих близких.</p>
+                    <!-- Текст описания -->
+                    <div class="hero-btns">
+                        <!-- Контейнер для кнопок призыва к действию -->
+                        <a href="#threats" class="btn btn-primary">Основные угрозы</a>
+                        <!-- Кнопка перехода к угрозам -->
+                        <a href="#scenarios" class="btn btn-secondary">Проверить знания</a>
+                        <!-- Кнопка перехода к тестированию -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция основных угроз -->
+        <section class="threats-section" id="threats">
+            <!-- Секция с описанием угроз -->
+            <div class="container">
+                <!-- Контейнер для центрирования -->
+                <h2 class="section-title">Основные угрозы</h2>
+                <!-- Заголовок секции -->
+                <p class="section-subtitle">Узнайте о наиболее распространенных чрезвычайных ситуациях и способах защиты</p>
+                <!-- Подзаголовок секции -->
+                
+                <div class="threats-grid">
+                    <!-- Сетка для карточек угроз -->
+                    
+                    <!-- Карточка 1: Пожар -->
+                    <div class="threat-card" data-threat="fire">
+                        <!-- Карточка с атрибутом для идентификации типа угрозы -->
+                        <div class="threat-icon threat-icon-fire">
+                            <!-- Контейнер иконки с цветовым классом -->
+                            <i class="fas fa-fire"></i>
+                            <!-- Иконка огня -->
+                        </div>
+                        <h3 class="threat-title">Пожар</h3>
+                        <!-- Название угрозы -->
+                        <p class="threat-description">Возгорание в здании, лесу или на открытой территории.</p>
+                        <!-- Краткое описание -->
+                        <button class="threat-details-btn" data-threat="fire">Действия при пожаре</button>
+                        <!-- Кнопка открытия инструкции -->
+                    </div>
+                    
+                    <!-- Карточка 2: Наводнение -->
+                    <div class="threat-card" data-threat="flood">
+                        <div class="threat-icon threat-icon-flood">
+                            <i class="fas fa-tint"></i>
+                            <!-- Иконка капли воды -->
+                        </div>
+                        <h3 class="threat-title">Наводнение</h3>
+                        <p class="threat-description">Затопление территории в результате подъёма уровня воды.</p>
+                        <button class="threat-details-btn" data-threat="flood">Действия при наводнении</button>
+                    </div>
+                    
+                    <!-- Карточка 3: Землетрясение -->
+                    <div class="threat-card" data-threat="earthquake">
+                        <div class="threat-icon threat-icon-earthquake">
+                            <i class="fas fa-mountain"></i>
+                            <!-- Иконка горы -->
+                        </div>
+                        <h3 class="threat-title">Землетрясение</h3>
+                        <p class="threat-description">Подземные толчки и колебания земной поверхности.</p>
+                        <button class="threat-details-btn" data-threat="earthquake">Действия при землетрясении</button>
+                    </div>
+                    
+                    <!-- Карточка 4: Ураган -->
+                    <div class="threat-card" data-threat="storm">
+                        <div class="threat-icon threat-icon-storm">
+                            <i class="fas fa-wind"></i>
+                            <!-- Иконка ветра -->
+                        </div>
+                        <h3 class="threat-title">Ураган / Буря</h3>
+                        <p class="threat-description">Сильный ветер, сопровождающийся ливнями и грозами.</p>
+                        <button class="threat-details-btn" data-threat="storm">Действия при урагане</button>
+                    </div>
+                    
+                    <!-- Карточка 5: Химическая авария -->
+                    <div class="threat-card" data-threat="chemical">
+                        <div class="threat-icon threat-icon-chemical">
+                            <i class="fas fa-radiation-alt"></i>
+                            <!-- Иконка радиации -->
+                        </div>
+                        <h3 class="threat-title">Химическая авария</h3>
+                        <p class="threat-description">Выброс опасных химических веществ в окружающую среду.</p>
+                        <button class="threat-details-btn" data-threat="chemical">Действия при аварии</button>
+                    </div>
+                    
+                    <!-- Карточка 6: Гроза -->
+                    <div class="threat-card" data-threat="thunderstorm">
+                        <div class="threat-icon threat-icon-thunderstorm">
+                            <i class="fas fa-bolt"></i>
+                            <!-- Иконка молнии -->
+                        </div>
+                        <h3 class="threat-title">Гроза</h3>
+                        <p class="threat-description">Атмосферное явление, сопровождающееся молниями и громом.</p>
+                        <button class="threat-details-btn" data-threat="thunderstorm">Действия во время грозы</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ: Способы информирования населения о ЧС -->
+        <section class="info-section" id="info">
+            <!-- Секция с классом "info-section" и якорем "info" для навигации -->
+            <div class="container">
+                <!-- Контейнер для ограничения ширины содержимого -->
+                <h2 class="section-title">Способы информирования населения о ЧС</h2>
+                <!-- Заголовок секции второго уровня -->
+                <p class="section-subtitle">Основные каналы оповещения и информирования граждан при чрезвычайных ситуациях в Российской Федерации</p>
+                <!-- Подзаголовок секции с кратким описанием -->
+                
+                <div class="info-grid">
+                    <!-- Основной контейнер с использованием CSS Grid для двух колонок -->
+                    
+                    <!-- ЛЕВАЯ КОЛОНКА: Текстовый контент -->
+                    <div class="info-content">
+                        <!-- Контейнер для текстовой информации -->
+                        <h3 class="info-heading">Система оповещения в РФ</h3>
+                        <!-- Заголовок третьего уровня для левой колонки -->
+                        
+                        <div class="info-item">
+                            <!-- Первый информационный блок -->
+                            <div class="info-icon">
+                                <!-- Контейнер для иконки -->
+                                <i class="fas fa-bullhorn"></i>
+                                <!-- Иконка рупора из Font Awesome -->
+                            </div>
+                            <div class="info-description">
+                                <!-- Контейнер для текстового описания -->
+                                <h4>Электронные сирены и громкоговорители</h4>
+                                <!-- Заголовок четвертого уровня для пункта -->
+                                <p>Уличные системы оповещения, передающие звуковые сигналы "Внимание всем!" и речевые сообщения о характере угрозы и порядке действий.</p>
+                                <!-- Описание способа информирования -->
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <!-- Второй информационный блок -->
+                            <div class="info-icon">
+                                <i class="fas fa-tv"></i>
+                                <!-- Иконка телевизора -->
+                            </div>
+                            <div class="info-description">
+                                <h4>Телевидение и радио</h4>
+                                <p>Экстренные выпуски новостей на федеральных и региональных каналах с прерыванием текущего вещания для передачи важной информации.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <!-- Третий информационный блок -->
+                            <div class="info-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                                <!-- Иконка мобильного телефона -->
+                            </div>
+                            <div class="info-description">
+                                <h4>СМС-рассылка и мобильные приложения</h4>
+                                <p>Целевая рассылка экстренных сообщений через операторов сотовой связи и push-уведомления в официальных приложениях МЧС России.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <!-- Четвертый информационный блок -->
+                            <div class="info-icon">
+                                <i class="fas fa-broadcast-tower"></i>
+                                <!-- Иконка радиовышки -->
+                            </div>
+                            <div class="info-description">
+                                <h4>Система "ОКСИОН"</h4>
+                                <p>Общероссийская комплексная система информирования и оповещения населения в местах массового пребывания людей (вокзалы, аэропорты, ТЦ).</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Конец левой текстовой колонки -->
+                    
+                    <!-- ПРАВАЯ КОЛОНКА: Видео и дополнительная карточка -->
+                    <div class="info-video">
+                        <!-- Контейнер для видео-контента -->
+                        <h3 class="video-heading">Как происходит оповещение</h3>
+                        <!-- Заголовок для видео-блока -->
+                        <div class="video-container">
+                            <!-- Контейнер для видео с фиксированными размерами -->
+                            <iframe 
+                                src="https://vk.com/video_ext.php?oid=-198139562&id=456239035&hash=5aad6f1dc2e516b0" 
+                                allow="autoplay; encrypted-media; fullscreen; picture-in-picture" 
+                                allowfullscreen
+                                frameborder="0"
+                                width="100%"
+                                height="315"
+                                title="Пример экстренного оповещения населения">
+                            </iframe>
+                            <!-- iframe для встраивания видео с VK -->
+                        </div>
+                        <p class="video-note">Видео предоставлено МЧС России. Для получения актуальной информации следите за официальными источниками.</p>
+                        <!-- Пояснительная надпись под видео -->
+                        
+                        <!-- ПЯТЫЙ ИНФОРМАЦИОННЫЙ БЛОК: Интернет-ресурсы (перенесен под видео) -->
+                        <div class="info-item internet-resources">
+                            <!-- Информационный блок с дополнительным классом -->
+                            <div class="info-icon">
+                                <i class="fas fa-globe"></i>
+                                <!-- Иконка глобуса -->
+                            </div>
+                            <div class="info-description">
+                                <h4>Интернет-ресурсы</h4>
+                                <p>Официальные сайты МЧС России, региональных органов власти, социальные сети и специализированные порталы о безопасности.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Конец правой видео колонки -->
+                </div>
+                <!-- Конец контейнера сетки -->
+            </div>
+        </section>
+        <!-- Конец секции информирования -->
+
+        <!-- Секция инструкций -->
+        <section class="instructions-section" id="instructions">
+            <!-- Секция пошаговых инструкций -->
+            <div class="container">
+                <h2 class="section-title">Пошаговые инструкции</h2>
+                <p class="section-subtitle">Подробные руководства по действиям в различных чрезвычайных ситуациях</p>
+                
+                <div class="instructions-container">
+                    <!-- Контейнер для инструкций -->
+                    <div class="instruction-content">
+                        <!-- Содержимое инструкций -->
+                        <h3 class="instruction-title">Выберите угрозу для просмотра инструкции</h3>
+                        <!-- Заголовок инструкций -->
+                        <p class="instruction-intro">Нажмите на одну из кнопок выше или выберите угрозу из списка, чтобы увидеть пошаговую инструкцию действий.</p>
+                        <!-- Вводный текст -->
+                        
+                        <div class="step-by-step" id="stepContainer">
+                            <!-- Контейнер для шагов инструкции -->
+                            <div class="default-instruction">
+                                <!-- Инструкция по умолчанию -->
+                                
+                                <!-- Шаг 1 -->
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <!-- Номер шага -->
+                                    <div class="step-content">
+                                        <!-- Содержимое шага -->
+                                        <h4>Ознакомьтесь с видами угроз</h4>
+                                        <!-- Заголовок шага -->
+                                        <p>В разделе "Основные угрозы" представлены наиболее распространенные чрезвычайные ситуации.</p>
+                                        <!-- Описание шага -->
+                                    </div>
+                                </div>
+                                
+                                <!-- Шаг 2 -->
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Изучите инструкции</h4>
+                                        <p>Нажмите на кнопку "Действия при..." на карточке угрозы, чтобы увидеть пошаговое руководство.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Шаг 3 -->
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Пройдите интерактивные сценарии</h4>
+                                        <p>В разделе "Сценарии" вы можете проверить свои знания в симуляции чрезвычайной ситуации.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Блок с экстренными номерами -->
+                        <div class="emergency-numbers">
+                            <h4><i class="fas fa-phone emergency-icon"></i> Экстренные номера</h4>
+                            <!-- Заголовок с иконкой телефона -->
+                            <div class="numbers-grid">
+                                <!-- Сетка для номеров -->
+                                
+                                <!-- Номер 101 -->
+                                <div class="number-item">
+                                    <div class="number">101</div>
+                                    <!-- Сам номер -->
+                                    <div class="number-description">Пожарная служба</div>
+                                    <!-- Описание службы -->
+                                </div>
+                                
+                                <!-- Номер 102 -->
+                                <div class="number-item">
+                                    <div class="number">102</div>
+                                    <div class="number-description">Полиция</div>
+                                </div>
+                                
+                                <!-- Номер 103 -->
+                                <div class="number-item">
+                                    <div class="number">103</div>
+                                    <div class="number-description">Скорая помощь</div>
+                                </div>
+                                
+                                <!-- Номер 112 -->
+                                <div class="number-item">
+                                    <div class="number">112</div>
+                                    <div class="number-description">Единый номер экстренных служб</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция интерактивных сценариев -->
+        <section class="scenarios-section" id="scenarios">
+            <!-- Секция с тестированием знаний -->
+            <div class="container">
+                <h2 class="section-title">Интерактивные сценарии</h2>
+                <p class="section-subtitle">Проверьте свои знания в симуляции чрезвычайной ситуации</p>
+                
+                <div class="scenario-container">
+                    <!-- Контейнер для сценария -->
+                    <div class="scenario-header">
+                        <!-- Шапка сценария -->
+                        <h3 class="scenario-title" id="scenarioTitle">Выберите сценарий для начала</h3>
+                        <!-- Заголовок сценария -->
+                        <div class="scenario-progress">
+                            <!-- Блок прогресса -->
+                            <div class="progress-bar">
+                                <!-- Прогресс-бар -->
+                                <div class="progress-fill" id="progressFill"></div>
+                                <!-- Заполненная часть -->
+                            </div>
+                            <span class="progress-text">Шаг <span id="currentStep">0</span> из <span id="totalSteps">0</span></span>
+                            <!-- Текст прогресса -->
+                        </div>
+                    </div>
+                    
+                    <div class="scenario-content">
+                        <!-- Основное содержимое сценария -->
+                        <div class="scenario-description" id="scenarioDescription">
+                            <!-- Описание или вопрос -->
+                            <p>Выберите один из сценариев ниже, чтобы начать интерактивное обучение. В каждом сценарии вам будет предложено принять решение в симуляции чрезвычайной ситуации.</p>
+                        </div>
+                        
+                        <div class="scenario-choices" id="scenarioChoices">
+                            <!-- Варианты выбора -->
+                            <div class="choice-buttons" id="scenarioSelectButtons">
+                                <!-- Кнопки выбора сценария -->
+                                <button class="choice-btn scenario-select-btn" data-scenario="fire">Сценарий: Пожар в квартире</button>
+                                <button class="choice-btn scenario-select-btn" data-scenario="flood">Сценарий: Внезапное наводнение</button>
+                                <button class="choice-btn scenario-select-btn" data-scenario="earthquake">Сценарий: Землетрясение</button>
+                            </div>
+                        </div>
+                        
+                        <div class="scenario-feedback" id="scenarioFeedback"></div>
+                        <!-- Блок обратной связи -->
+                        
+                        <div class="scenario-controls">
+                            <!-- Панель управления -->
+                            <button class="btn btn-control" id="prevBtn" disabled>Назад</button>
+                            <!-- Кнопка назад -->
+                            <button class="btn btn-control" id="restartBtn" disabled>Начать заново</button>
+                            <!-- Кнопка перезапуска -->
+                            <button class="btn btn-primary btn-control" id="nextBtn" disabled>Далее</button>
+                            <!-- Кнопка далее -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ: Актуальные ссылки -->
+        <section class="links-section" id="links">
+            <!-- Секция с актуальными ссылками на законодательные акты -->
+            <div class="container">
+                <h2 class="section-title">Актуальные ссылки</h2>
+                <!-- Заголовок секции -->
+                <p class="section-subtitle">Основные законодательные акты Российской Федерации в области гражданской обороны и защиты от чрезвычайных ситуаций</p>
+                <!-- Подзаголовок секции -->
+                
+                <div class="links-grid">
+                    <!-- Сетка для карточек со ссылками -->
+                    
+                    <!-- Карточка 1: Федеральный закон №28 -->
+                    <div class="link-card">
+                        <div class="link-icon">
+                            <i class="fas fa-gavel"></i>
+                            <!-- Иконка судейского молотка для законов -->
+                        </div>
+                        <h3 class="link-title">Федеральный закон №28</h3>
+                        <!-- Название закона -->
+                        <p class="link-description">"О гражданской обороне" от 12.02.1998</p>
+                        <!-- Описание закона -->
+                        <a href="https://base.garant.ru/178160/?ysclid=mk6pfqx8rr512586439" 
+                           class="link-btn" 
+                           target="_blank" 
+                           rel="noopener noreferrer">
+                            <!-- Ссылка на закон с атрибутами безопасности -->
+                            <i class="fas fa-external-link-alt"></i> Открыть документ
+                        </a>
+                    </div>
+                    
+                    <!-- Карточка 2: Федеральный закон №68 (ИСПРАВЛЕННАЯ ССЫЛКА) -->
+                    <div class="link-card">
+                        <div class="link-icon">
+                            <i class="fas fa-book"></i>
+                            <!-- Иконка книги для документов -->
+                        </div>
+                        <h3 class="link-title">Федеральный закон №68</h3>
+                        <p class="link-description">"О защите населения и территорий от ЧС природного и техногенного характера" от 21.12.1994</p>
+                        <a href="https://base.garant.ru/10107960/?ysclid=mk6q5eljeu501013913" 
+                           class="link-btn" 
+                           target="_blank" 
+                           rel="noopener noreferrer">
+                            <!-- ИСПРАВЛЕННАЯ ССЫЛКА -->
+                            <i class="fas fa-external-link-alt"></i> Открыть документ
+                        </a>
+                    </div>
+                    
+                    <!-- Карточка 3: Указ Президента №1522 (НОВАЯ КАРТОЧКА) -->
+                    <div class="link-card">
+                        <div class="link-icon">
+                            <i class="fas fa-file-signature"></i>
+                            <!-- Иконка подписанного документа для указов -->
+                        </div>
+                        <h3 class="link-title">Указ Президента №1522</h3>
+                        <!-- Название указа -->
+                        <p class="link-description">"О Комплексе мер по подготовке населения в области гражданской обороны и защиты от чрезвычайных ситуаций" от 30.12.2021</p>
+                        <!-- Описание указа с датой -->
+                        <a href="https://www.garant.ru/products/ipo/prime/doc/70157900/?ysclid=mk6z6ff5nb702138568" 
+                           class="link-btn" 
+                           target="_blank" 
+                           rel="noopener noreferrer">
+                           <!-- Ссылка на документ с атрибутами безопасности -->
+                            <i class="fas fa-external-link-alt"></i> Открыть документ
+                        </a>
+                    </div>
+                    
+                    <!-- Карточка 4: Федеральный закон №69 -->
+                    <div class="link-card">
+                        <div class="link-icon">
+                            <i class="fas fa-fire-extinguisher"></i>
+                            <!-- Иконка огнетушителя для пожарной безопасности -->
+                        </div>
+                        <h3 class="link-title">Федеральный закон №69</h3>
+                        <p class="link-description">"О пожарной безопасности" от 21.12.1994</p>
+                        <a href="https://base.garant.ru/10103955/?ysclid=mk6ph21ur263926820" 
+                           class="link-btn" 
+                           target="_blank" 
+                           rel="noopener noreferrer">
+                            <i class="fas fa-external-link-alt"></i> Открыть документ
+                        </a>
+                    </div>
+                    
+                    <!-- Карточка 5: Указ Президента №400 -->
+                    <div class="link-card">
+                        <div class="link-icon">
+                            <i class="fas fa-file-contract"></i>
+                            <!-- Иконка документа для указов -->
+                        </div>
+                        <h3 class="link-title">Указ Президента №400</h3>
+                        <p class="link-description">"Об утверждении Основ государственной политики Российской Федерации в области гражданской обороны" от 20.12.2016</p>
+                        <a href="https://base.garant.ru/401425792/?ysclid=mk6pht99qw464505585" 
+                           class="link-btn" 
+                           target="_blank" 
+                           rel="noopener noreferrer">
+                            <i class="fas fa-external-link-alt"></i> Открыть документ
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Дополнительная информация о ссылках -->
+                <div class="links-info">
+                    <h3><i class="fas fa-info-circle"></i> Важная информация</h3>
+                    <p>Все представленные ссылки ведут на официальный правовой портал "Гарант.ру". Для получения самой актуальной информации рекомендуем проверять документы на официальных сайтах государственных органов.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="contacts">
+        <!-- Футер с контактами -->
+        <div class="container">
+            <div class="footer-content">
+                <!-- Содержимое футера в три колонки -->
+                
+                <!-- Колонка 1: О сайте -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Безопасность в ЧС</h3>
+                    <!-- Заголовок колонки -->
+                    <p class="footer-text">Информационный ресурс о правильных действиях при чрезвычайных ситуациях. Помогаем населению быть подготовленным.</p>
+                    <!-- Текст описания -->
+                    <div class="social-links">
+                        <!-- Социальные ссылки -->
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <!-- ВКонтакте -->
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <!-- Telegram -->
+                        <a href="#" class="social-link"><i class="fab fa-odnoklassniki"></i></a>
+                        <!-- Одноклассники -->
+                    </div>
+                </div>
+                
+                <!-- Колонка 2: Быстрые ссылки -->
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Быстрые ссылки</h4>
+                    <ul class="footer-links">
+                        <!-- Список ссылок -->
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Главная</a></li>
+                        <li><a href="#threats"><i class="fas fa-chevron-right"></i> Основные угрозы</a></li>
+                        <li><a href="#info"><i class="fas fa-chevron-right"></i> Информирование</a></li>
+                        <li><a href="#instructions"><i class="fas fa-chevron-right"></i> Инструкции</a></li>
+                        <li><a href="#scenarios"><i class="fas fa-chevron-right"></i> Сценарии</a></li>
+                        <li><a href="#links"><i class="fas fa-chevron-right"></i> Актуальные ссылки</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Колонка 3: Контакты -->
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Контакты</h4>
+                    <ul class="footer-contacts">
+                        <!-- Список контактов -->
+                        <li><i class="fas fa-phone"></i> Единый номер: 112</li>
+                        <!-- Телефон -->
+                        <li><i class="fas fa-envelope"></i> info@chs-safety.ru</li>
+                        <!-- Email -->
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Безопасности, д. 1</li>
+                        <!-- Адрес -->
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <!-- Нижняя часть футера -->
+                <p>&copy; 2023 Безопасность в ЧС. Все права защищены.</p>
+                <!-- Копирайт -->
+                <p>Информация предоставлена для ознакомления. В реальной чрезвычайной ситуации следуйте указаниям спасательных служб. Выполнено в учебных целях</p>
+                <!-- Предупреждение -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для инструкций -->
+    <div class="modal-overlay" id="instructionModal">
+        <!-- Фон модального окна -->
+        <div class="modal-content">
+            <!-- Контент модального окна -->
+            <div class="modal-header">
+                <!-- Шапка модального окна -->
+                <h3 class="modal-title" id="modalTitle">Инструкция</h3>
+                <!-- Заголовок окна -->
+                <button class="modal-close" id="modalClose">&times;</button>
+                <!-- Кнопка закрытия -->
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Тело модального окна -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Подключение JavaScript файла -->
+</body>
+</html>
+<!-- Конец HTML документа -->
